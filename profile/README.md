@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+Bienvenido a la organización de Github de los Solution Engineers de Snowflake Iberia. Aquí podrás encontrar repositorios en los que el equipo desarrolla demos o buenas prácticas. Estos repositorios son un best effort y debes sincronizarte con tu equipo de cuenta para utilizarlos, recuerda que la información oficial siempre reside en la documentación de Snowflake: https://docs.snowflake.com/ y en los Quickstarts: https://quickstarts.snowflake.com/
 <!--
 
 **Here are some ideas to get you started:**
